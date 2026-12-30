@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy New Year, Chinu</title>
+<meta name="claude:search" content="A New Year greeting as a small 3D night island. Walk through photo, video, dance, ferris wheel and letter stops to a fireworks finale.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="start">
+  <p class="small">a little world, made only for</p>
+  <h1>Chinu</h1>
+  <p class="small">from your best friend Shreyas</p>
+  <button id="go">Enter the island ✨</button>
+  <p class="tiny">Turn your sound on 🔊</p>
+</div>
+<div id="hud" hidden>
+  <div id="dots"></div>
+  <button id="mute" aria-label="Music on or off">🔊</button>
+</div>
+<div id="card" hidden>
+  <h2 id="t"></h2><p id="x"></p>
+  <div class="row"><button id="back" class="ghost" aria-label="Previous stop">‹</button><button id="extra" class="ghost"></button><button id="next"></button></div>
+</div>
+<div id="final" hidden><p>HAPPY NEW YEAR</p><h1 id="yr"></h1><h2>Chinu 💛</h2><p id="count"></p></div>
+<div id="modal" hidden><button id="close" aria-label="Close">✕</button><div id="body"></div></div>
+<script src="assets/lib/three.min.js"></script>
+<script src="assets/textures.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
